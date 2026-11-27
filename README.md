@@ -65,6 +65,14 @@ const rohit = {
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3>Bookly</h3>
+      <p>Appointment booking for small businesses. Clients book on a public page that only ever offers times that are really free, and can reschedule or cancel from a private link. Owners run their day from a dashboard with a team calendar, working hours, time off and analytics computed from real bookings. Double bookings are blocked three ways: a DST-aware slot engine, a server-side re-check, and a PostgreSQL exclusion constraint, verified by a 20-way concurrent booking test.</p>
+      <p><img src="https://img.shields.io/badge/Next.js_16-0D1324?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/TypeScript-0D1324?style=flat-square&logo=typescript&logoColor=38E1FF" alt="TypeScript" /> <img src="https://img.shields.io/badge/Prisma_7-0D1324?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" /> <img src="https://img.shields.io/badge/PostgreSQL-0D1324?style=flat-square&logo=postgresql&logoColor=38E1FF" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Playwright-0D1324?style=flat-square&logo=playwright&logoColor=2EAD33" alt="Playwright" /></p>
+      <a href="https://github.com/rohit1914e/bookly-booking">Source</a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>Network Latency Predictor</h3>
       <p>Reconstructs missing network latency measurements with Lagrange interpolation, Newton divided differences and natural cubic splines, opening on a live 3D network simulation.</p>
