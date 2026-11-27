@@ -1,24 +1,130 @@
-# 💫 About Me:
-👋 Small Introduction<br><br>Hi, I'm Rohit A, a CSE-AI student at Saveetha University with a passion for building modern, scalable software. I enjoy creating visually appealing user interfaces backed by powerful and efficient systems. My goal is to become a software engineer and full-stack developer who builds products that solve real-world problems.<br><br>📝 About Me<br><br>I'm Rohit A, a Computer Science and Engineering (AI) student at Saveetha University, Chennai, aspiring to become a Software Engineer and Full Stack Developer. My interest in programming began simply because I genuinely enjoyed it, and that curiosity has grown into a passion for building impactful software.<br><br>I'm fascinated by the rapid evolution of Artificial Intelligence and the possibilities it brings to modern software development. I enjoy developing SaaS applications, designing clean and interactive user interfaces, and building scalable backend systems that work seamlessly together.<br><br>My primary interests lie in AI-powered web development, software engineering, DevOps, and application scaling. I love turning ideas into real products, whether it's a personal project or a solution for clients. One of my long-term goals is to build a software consultancy that delivers high-quality digital products and innovative solutions.<br><br>I consider myself a fast learner who enjoys exploring new technologies and challenging concepts. Although I'm naturally an introvert, I often ask deep and unconventional questions because I believe understanding problems from different perspectives leads to better solutions. I strive to create software that is not only functional but also polished, intuitive, and enjoyable to use.<br><br>I believe great software is a combination of beautiful user experiences, powerful backend architecture, and continuous learning—and that's exactly the kind of developer I'm working to become every day.
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Rohit A: full-stack developer and CSE (AI) student at Saveetha University, Chennai" />
+</p>
 
+<p align="center">
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=38E1FF&center=true&vCenter=true&width=760&lines=I+build+full-stack+web+apps+end+to+end;TypeScript+%2B+React+on+the+front%2C+Node+%2B+PostgreSQL+behind+it;Interfaces+that+feel+polished%2C+backends+that+hold+up;Currently+exploring+AI-powered+web+development" alt="Typing animation describing what Rohit builds" />
+  </a>
+</p>
 
-## 🌐 Socials:
-[![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/rohit.a) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rohit_19______) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/rohit-rohit-68b8a2406/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rohitpro340@gmail.com) 
+<p align="center">
+  <a href="https://www.linkedin.com/in/rohit-rohit-68b8a2406/"><img src="https://img.shields.io/badge/LinkedIn-Rohit%20A-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1324" alt="LinkedIn" /></a>
+  <a href="mailto:rohitpro340@gmail.com"><img src="https://img.shields.io/badge/Email-rohitpro340-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1324" alt="Email" /></a>
+  <a href="https://instagram.com/rohit_19______"><img src="https://img.shields.io/badge/Instagram-rohit__19-F472B6?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0D1324" alt="Instagram" /></a>
+  <img src="https://komarev.com/ghpvc/?username=rohit1914e&label=Profile%20views&color=38E1FF&style=for-the-badge" alt="Profile views" />
+</p>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![CircleCI](https://img.shields.io/badge/circleci-%23161616.svg?style=for-the-badge&logo=circleci&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Sentry](https://img.shields.io/badge/sentry-%23362D59.svg?style=for-the-badge&logo=sentry&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Rohit&theme=shadow_green&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Rohit&theme=shadow_green&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Rohit&theme=shadow_green&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Rohit&theme=shadow_green&no-frame=false&no-bg=true&margin-w=4)
+## About me
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Rohit&limit=5&theme=dark&combine_all_yearly_contributions=true)
+I'm a third-year Computer Science and Engineering (AI) student at Saveetha University, Chennai, working toward becoming a software engineer and full-stack developer. Programming started as something I simply enjoyed, and it turned into building real products: clean, interactive interfaces on top of backends that are designed to scale.
 
----
-[![](https://komarev.com/ghpvc/?username=Rohit&icon=6&color=3)](https://visitcount.itsvg.in)
+```ts
+const rohit = {
+  studying: "B.E. Computer Science and Engineering (AI), Saveetha University",
+  basedIn: "Chennai, India",
+  enjoys: ["SaaS products", "UI that feels polished", "backend architecture", "DevOps and scaling"],
+  exploring: "AI-powered web development",
+  longTermGoal: "a software consultancy that ships high-quality products",
+  workingStyle: "fast learner who asks the unusual question to understand the real problem",
+};
+```
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## Tech I work with
+
+<table align="center">
+  <tr>
+    <td align="right"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,js,py,java,cpp,r,powershell&theme=dark" alt="TypeScript, JavaScript, Python, Java, C++, R, PowerShell" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,vite,tailwind,threejs,bootstrap,html,css&theme=dark" alt="React, Vite, Tailwind CSS, Three.js, Bootstrap, HTML, CSS" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Backend and data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,postgres,supabase,firebase,sqlite,dotnet&theme=dark" alt="Node.js, Express, PostgreSQL, Supabase, Firebase, SQLite, .NET" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Cloud and DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,cloudflare,vercel,netlify,nginx,githubactions,gitlab&theme=dark" alt="AWS, Cloudflare, Vercel, Netlify, Nginx, GitHub Actions, GitLab" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Testing and tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=vitest,selenium,git,github,anaconda,vscode&theme=dark" alt="Vitest, Selenium, Git, GitHub, Anaconda, VS Code" /></td>
+  </tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Network Latency Predictor</h3>
+      <p>Reconstructs missing network latency measurements with Lagrange interpolation, Newton divided differences and natural cubic splines, opening on a live 3D network simulation.</p>
+      <p><img src="https://img.shields.io/badge/React-0D1324?style=flat-square&logo=react&logoColor=38E1FF" alt="React" /> <img src="https://img.shields.io/badge/Three.js-0D1324?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" /> <img src="https://img.shields.io/badge/TypeScript-0D1324?style=flat-square&logo=typescript&logoColor=38E1FF" alt="TypeScript" /> <img src="https://img.shields.io/badge/Vitest-0D1324?style=flat-square&logo=vitest&logoColor=FCC72B" alt="Vitest" /></p>
+      <a href="https://applied-maths.vercel.app">Live demo</a> &nbsp;|&nbsp; <a href="https://github.com/rohit1914e/numerical-maths">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Stokes' Theorem 3D Lab</h3>
+      <p>An interactive three.js lab where you pick a vector field, surface and boundary curve, and watch circulation and curl flux computed live and stay equal.</p>
+      <p><img src="https://img.shields.io/badge/Three.js-0D1324?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" /> <img src="https://img.shields.io/badge/JavaScript-0D1324?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /></p>
+      <a href="https://3d-vector-calculus-visualization-us.vercel.app">Live demo</a> &nbsp;|&nbsp; <a href="https://github.com/rohit1914e/3D-Vector-Calculus-Visualization-Using-Stokes-Theorem">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>ENERGEX</h3>
+      <p>Hybrid solar, wind and battery energy simulation that uses the Laplace transform to model how the equipment responds, with forecasting and dashboards.</p>
+      <p><img src="https://img.shields.io/badge/React-0D1324?style=flat-square&logo=react&logoColor=38E1FF" alt="React" /> <img src="https://img.shields.io/badge/Python-0D1324?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" /> <img src="https://img.shields.io/badge/Recharts-0D1324?style=flat-square&logoColor=white" alt="Recharts" /></p>
+      <a href="https://github.com/rohit1914e/applied_maths">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>EduMetrics</h3>
+      <p>Student performance prediction on a PostgreSQL star-schema warehouse, with five scikit-learn classifiers behind a Node API and a React early-warning dashboard.</p>
+      <p><img src="https://img.shields.io/badge/PostgreSQL-0D1324?style=flat-square&logo=postgresql&logoColor=38E1FF" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/scikit--learn-0D1324?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn" /> <img src="https://img.shields.io/badge/Express-0D1324?style=flat-square&logo=express&logoColor=white" alt="Express" /></p>
+      <a href="https://github.com/rohit1914e/data-warehouse-project">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>HomeSweetHome</h3>
+      <p>A private web home for six roommates: cooking votes, washing machine booking and a real-time group chat, on Express, PostgreSQL and Socket.IO.</p>
+      <p><img src="https://img.shields.io/badge/Socket.IO-0D1324?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" /> <img src="https://img.shields.io/badge/PostgreSQL-0D1324?style=flat-square&logo=postgresql&logoColor=38E1FF" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Playwright-0D1324?style=flat-square&logo=playwright&logoColor=2EAD33" alt="Playwright" /></p>
+      <a href="https://github.com/rohit1914e/homesweethome">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Generative AI and LLM labs</h3>
+      <p>All 62 lab programs for the Generative AI and Large Language Models course, each committed with its real output.</p>
+      <p><img src="https://img.shields.io/badge/Python-0D1324?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" /></p>
+      <a href="https://github.com/rohit1914e/GEN-AI-CSA65">Source</a>
+    </td>
+  </tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## GitHub activity
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rohit1914e&show_icons=true&hide_border=true&bg_color=0D1324&title_color=38E1FF&icon_color=8B5CF6&text_color=C9D4E8&ring_color=38E1FF" alt="GitHub stats for rohit1914e" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohit1914e&layout=compact&langs_count=8&hide_border=true&bg_color=0D1324&title_color=38E1FF&text_color=C9D4E8" alt="Most used languages for rohit1914e" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=rohit1914e&hide_border=true&background=0D1324&ring=38E1FF&fire=F472B6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38E1FF&sideLabels=C9D4E8&dates=7C8BA8&stroke=1E2A44" alt="Contribution streak for rohit1914e" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rohit1914e&bg_color=0D1324&color=C9D4E8&line=38E1FF&point=F472B6&area=true&area_color=8B5CF6&hide_border=true" alt="Contribution activity graph for rohit1914e" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38E1FF,50:8B5CF6,100:F472B6&height=110&section=footer" width="100%" alt="" />
+</p>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="8" viewBox="0 0 1200 8" role="img" aria-label="Section divider">
+  <defs>
+    <linearGradient id="base" x1="0" x2="1">
+      <stop offset="0" stop-color="#38E1FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#8B5CF6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#38E1FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="0" x2="1">
+      <stop offset="0" stop-color="#F472B6" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#38E1FF"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .s { animation: run 5s ease-in-out infinite; }
+      @keyframes run { from { transform: translateX(-240px); } to { transform: translateX(1200px); } }
+      @media (prefers-reduced-motion: reduce) { .s { animation: none; opacity: 0; } }
+    </style>
+  </defs>
+  <rect y="3" width="1200" height="2" rx="1" fill="url(#base)"/>
+  <rect class="s" y="2" width="240" height="4" rx="2" fill="url(#spark)"/>
+</svg>
