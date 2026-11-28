@@ -73,6 +73,14 @@ const rohit = {
     </td>
   </tr>
   <tr>
+    <td colspan="2" valign="top">
+      <h3>Stockify</h3>
+      <p>Inventory and business management on an append-only stock ledger: products across locations, purchase orders received in parts, sales with cost snapshots for true margins, transfers, counts, low-stock alerts, reorder suggestions, barcode labels and camera scanning, reports and roles. PostgreSQL refuses negative balances and edits to history, and a test of 20 checkouts racing for 5 units sells exactly 5.</p>
+      <p><img src="https://img.shields.io/badge/Next.js_16-0D1324?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/TypeScript-0D1324?style=flat-square&logo=typescript&logoColor=38E1FF" alt="TypeScript" /> <img src="https://img.shields.io/badge/Prisma_7-0D1324?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" /> <img src="https://img.shields.io/badge/PostgreSQL-0D1324?style=flat-square&logo=postgresql&logoColor=38E1FF" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Recharts-0D1324?style=flat-square&logoColor=white" alt="Recharts" /></p>
+      <a href="https://github.com/rohit1914e/stockify-inventory">Source</a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>Network Latency Predictor</h3>
       <p>Reconstructs missing network latency measurements with Lagrange interpolation, Newton divided differences and natural cubic splines, opening on a live 3D network simulation.</p>
