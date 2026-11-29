@@ -81,6 +81,14 @@ const rohit = {
     </td>
   </tr>
   <tr>
+    <td colspan="2" valign="top">
+      <h3>HelpdeskX</h3>
+      <p>A customer support desk with multi-tenant workspaces and a public customer portal. Tickets carry first-response and resolution SLA countdowns computed from real timestamps, internal notes are excluded from everything a customer can see (verified by tests), attachments download only through an authorised route, search covers every reply and note, and open queues update live over Server-Sent Events. Analytics and agent performance are computed from the tickets.</p>
+      <p><img src="https://img.shields.io/badge/Next.js_16-0D1324?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/TypeScript-0D1324?style=flat-square&logo=typescript&logoColor=38E1FF" alt="TypeScript" /> <img src="https://img.shields.io/badge/Prisma_7-0D1324?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" /> <img src="https://img.shields.io/badge/PostgreSQL-0D1324?style=flat-square&logo=postgresql&logoColor=38E1FF" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Playwright-0D1324?style=flat-square&logo=playwright&logoColor=2EAD33" alt="Playwright" /></p>
+      <a href="https://github.com/rohit1914e/helpdeskx-support">Source</a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>Network Latency Predictor</h3>
       <p>Reconstructs missing network latency measurements with Lagrange interpolation, Newton divided differences and natural cubic splines, opening on a live 3D network simulation.</p>
