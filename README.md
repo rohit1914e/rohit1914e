@@ -89,6 +89,14 @@ const rohit = {
     </td>
   </tr>
   <tr>
+    <td colspan="2" valign="top">
+      <h3>CloudNest</h3>
+      <p>A cloud drive where file bytes go straight from the browser to S3-compatible object storage and PostgreSQL holds only metadata. Folders, versions, previews, sharing with viewer and editor roles, public links with passwords, expiry and exact download limits, trash with restore, and storage analytics. Quota is reserved atomically so parallel uploads can't overshoot it, and every upload is verified before it appears.</p>
+      <p><img src="https://img.shields.io/badge/Next.js_16-0D1324?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/TypeScript-0D1324?style=flat-square&logo=typescript&logoColor=38E1FF" alt="TypeScript" /> <img src="https://img.shields.io/badge/Prisma_7-0D1324?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" /> <img src="https://img.shields.io/badge/S3_API-0D1324?style=flat-square&logo=amazons3&logoColor=FF9900" alt="S3 API" /> <img src="https://img.shields.io/badge/PostgreSQL-0D1324?style=flat-square&logo=postgresql&logoColor=38E1FF" alt="PostgreSQL" /></p>
+      <a href="https://github.com/rohit1914e/cloudnest-storage">Source</a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>Network Latency Predictor</h3>
       <p>Reconstructs missing network latency measurements with Lagrange interpolation, Newton divided differences and natural cubic splines, opening on a live 3D network simulation.</p>
