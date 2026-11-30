@@ -113,6 +113,14 @@ const rohit = {
     </td>
   </tr>
   <tr>
+    <td colspan="2" valign="top">
+      <h3>Synapse</h3>
+      <p>A real-time collaborative workspace. Documents and whiteboards are edited by several people at once as Yjs CRDTs over an authenticated WebSocket server that re-checks each person's role on every connection, so viewers are read-only on the server. Threaded comments with mentions, version history with restore, a kanban board that detects conflicting edits, and everything persisted to PostgreSQL.</p>
+      <p><img src="https://img.shields.io/badge/Next.js_16-0D1324?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/TypeScript-0D1324?style=flat-square&logo=typescript&logoColor=38E1FF" alt="TypeScript" /> <img src="https://img.shields.io/badge/Yjs-0D1324?style=flat-square&logo=yjs&logoColor=white" alt="Yjs" /> <img src="https://img.shields.io/badge/PostgreSQL-0D1324?style=flat-square&logo=postgresql&logoColor=38E1FF" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Playwright-0D1324?style=flat-square&logo=playwright&logoColor=2EAD33" alt="Playwright" /></p>
+      <a href="https://github.com/rohit1914e/synapse-workspace">Source</a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>Network Latency Predictor</h3>
       <p>Reconstructs missing network latency measurements with Lagrange interpolation, Newton divided differences and natural cubic splines, opening on a live 3D network simulation.</p>
