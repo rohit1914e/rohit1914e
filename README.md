@@ -170,6 +170,42 @@ const rohit = {
       <a href="https://github.com/rohit1914e/GEN-AI-CSA65">Source</a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Broken's Player</h3>
+      <p>A Windows desktop companion that lights song lyrics one word at a time in 13 visual styles. It detects the song through the Windows media session and fetches timed lyrics from LRCLIB, so it works with Spotify, Apple Music or any app.</p>
+      <p><img src="https://img.shields.io/badge/Electron-0D1324?style=flat-square&logo=electron&logoColor=47848F" alt="Electron" /> <img src="https://img.shields.io/badge/React-0D1324?style=flat-square&logo=react&logoColor=38E1FF" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-0D1324?style=flat-square&logo=typescript&logoColor=38E1FF" alt="TypeScript" /> <img src="https://img.shields.io/badge/Three.js-0D1324?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" /></p>
+      <a href="https://github.com/rohit1914e/brokens-player">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Stitch</h3>
+      <p>An academic collaboration platform: faculty publish milestones, students form teams with invite codes and submit work as versioned uploads, and faculty lock, grade and give feedback. Database constraints enforce team capacity and block duplicate submissions.</p>
+      <p><img src="https://img.shields.io/badge/React-0D1324?style=flat-square&logo=react&logoColor=38E1FF" alt="React" /> <img src="https://img.shields.io/badge/Supabase-0D1324?style=flat-square&logo=supabase&logoColor=3ECF8E" alt="Supabase" /> <img src="https://img.shields.io/badge/PostgreSQL-0D1324?style=flat-square&logo=postgresql&logoColor=38E1FF" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Playwright-0D1324?style=flat-square&logo=playwright&logoColor=2EAD33" alt="Playwright" /></p>
+      <a href="https://github.com/rohit1914e/CSA1009">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>EnviroGuard</h3>
+      <p>A React dashboard and FastAPI backend for an ESP32 environmental monitoring system, started with one command that runs both servers.</p>
+      <p><img src="https://img.shields.io/badge/React-0D1324?style=flat-square&logo=react&logoColor=38E1FF" alt="React" /> <img src="https://img.shields.io/badge/FastAPI-0D1324?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" /> <img src="https://img.shields.io/badge/Python-0D1324?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" /></p>
+      <a href="https://github.com/rohit1914e/ECA4714_PDSD">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Flight Delay Prediction</h3>
+      <p>Models an airline network as a graph: Floyd-Warshall finds shortest paths between every pair of airports and breadth-first search simulates how delays spread, shown in an interactive dashboard.</p>
+      <p><img src="https://img.shields.io/badge/Python-0D1324?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" /> <img src="https://img.shields.io/badge/Flask-0D1324?style=flat-square&logo=flask&logoColor=white" alt="Flask" /> <img src="https://img.shields.io/badge/JavaScript-0D1324?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /></p>
+      <a href="https://github.com/rohit1914e/CSA0617-DAA">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>RGJBD Commerce</h3>
+      <p>A responsive React shopping app with a product gallery, category and price filters, search and a cart managed with Redux Toolkit.</p>
+      <p><img src="https://img.shields.io/badge/React-0D1324?style=flat-square&logo=react&logoColor=38E1FF" alt="React" /> <img src="https://img.shields.io/badge/Redux-0D1324?style=flat-square&logo=redux&logoColor=764ABC" alt="Redux" /></p>
+      <a href="https://github.com/rohit1914e/CSA-0913">Source</a>
+    </td>
+  </tr>
 </table>
 
 <img src="assets/divider.svg" width="100%" alt="" />
